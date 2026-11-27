@@ -17,7 +17,7 @@
         </div>
         <form action="insertUser.php" method="POST">
             <label for="">Name</label><br>
-            <input type="text" name="name" placeholder="Enter user name">
+            <input type="text" name="name" placeholder="Enter user name" required>
             <label for="">Role</label>
             <select name="role" id="role">
                 <option value="admin">Admin</option>
@@ -26,9 +26,9 @@
             </select>
             <br><br>
             <label for="">Email</label><br>
-            <input type="email" name="email" placeholder="Enter user email"><br><br>
+            <input type="email" name="email" placeholder="Enter user email" required><br><br>
             <label for="">Password</label><br>
-            <input type="password" name="password" placeholder="Enter user pass"><br><br>
+            <input type="password" name="password" placeholder="Enter user pass" required><br><br>
             <button type="reset" id="btn">Cancel</button>
             <button type="submit" id="btn">Create user</button>
         </form>
